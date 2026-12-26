@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Демо: робоче місце магазину</title>
+<meta name="description" content="Інтерактивне демо системи для продуктового інтернет-магазину. Усі дані вигадані.">
+<link rel="stylesheet" href="icons/icons.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+ <div class="sidebar">
+  <div class="top-row"><a class="brand" href="#home"><span class="brand-logo"><i class="bi bi-box-seam"></i></span><span class="brand-text"><b>Shop ERP</b><small>робоче місце</small></span></a>
+  <button type="button" class="toggler" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i class="bi bi-list"></i></button></div>
+  <nav id="nav" aria-label="Розділи"></nav>
+ </div>
+ <main>
+  <div class="demo-banner">ДЕМО — усі дані вигадані. Змінюйте що завгодно: правки лишаються тільки у вашому браузері.</div>
+  <article class="content" id="app" tabindex="-1"><p class="empty">Завантаження…</p></article>
+ </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Для демо потрібен JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

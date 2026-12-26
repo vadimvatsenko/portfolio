@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автоматизація магазину: кейс</title>
+<meta name="description" content="Система, що веде продуктовий інтернет-магазин від цін постачальників до маржі по кожному замовленню.">
+<style>
+:root{--ink:#15211c;--soft:#54625b;--line:#dfe4df;--bg:#fff;--tint:#f3f5f1;--yellow:#f8d13c;--link:#0b5cad}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Bahnschrift,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,5.2vw,3.7rem);max-width:17ch}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+h3{font-size:1.2rem}
+p{margin:0;max-width:65ch}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+header{padding:28px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header strong{font-size:1.05rem}
+.hero{padding:40px 0 0;display:grid;gap:24px}
+.hero p{font-size:1.2rem;color:var(--soft)}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);text-decoration:none;font-weight:600;padding:13px 22px;border:1.5px solid var(--ink);border-radius:10px;justify-self:start}
+.cta{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+.btn:hover{background:#ffdf62}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+figcaption{font-size:.9rem;color:var(--soft);margin-top:8px}
+.hero figure{margin-top:16px}
+section{padding:80px 0 0}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:2px solid var(--ink);margin-top:56px;padding-top:20px}
+.facts b{display:block;font-size:1.7rem;line-height:1.2}
+.facts span{color:var(--soft);font-size:.98rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:28px}
+ul{margin:14px 0 0;padding-left:1.15em}li{margin:8px 0}
+.story{display:grid;gap:20px;padding-top:56px}
+.story .txt{display:grid;grid-template-columns:5fr 7fr;gap:16px 48px;align-items:start}
+.story .txt div{display:grid;gap:12px}
+.phone{grid-template-columns:7fr 4fr;gap:48px;align-items:center}
+.phone .copy{display:grid;gap:14px}
+.flow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink);border-radius:10px;overflow:hidden}
+.flow li{margin:0;padding:20px;border-left:1.5px solid var(--ink)}
+.flow li:first-child{border-left:0}.flow li:last-child{background:var(--yellow)}
+.flow b{display:block;margin-bottom:4px}
+dl{display:grid;grid-template-columns:200px 1fr;margin:24px 0 0;border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{font-weight:600}
+.contact{background:var(--tint);margin-top:88px;padding:64px 0}
+.contact .wrap{display:grid;gap:18px}
+@media(max-width:760px){
+ body{font-size:17px}section{padding-top:60px}
+ .facts{grid-template-columns:1fr 1fr}
+ .pair,.story .txt,.phone{grid-template-columns:1fr;gap:20px}
+ .flow{grid-template-columns:1fr}.flow li{border-left:0;border-top:1.5px solid var(--ink)}.flow li:first-child{border-top:0}
+ dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:2px}
+ .phone figure{max-width:300px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><strong><a href="https://github.com/vadimvatsenko" style="color:inherit;text-decoration:none">vadimvatsenko</a></strong><span>Автоматизація торгівлі та інтеграції</span></header>
+<main>
+<div class="hero">
+ <h1>Одна система замість 1С, Excel і ручної звірки</h1>
+ <p>Кейс продуктового інтернет-магазину з доставкою. Ціни постачальників, каталог, замовлення, документи й каса тепер в одному місці, і магазин працює в ньому щодня.</p>
+ <div class="cta"><a class="btn" href="demo/">Спробувати демо</a> <a href="#contact">Обговорити вашу задачу</a></div>
+ <figure><a href="demo/"><img src="img/home.jpg" width="2800" height="2000" alt="Головна: заробіток, графік за 14 днів, справи та найближчі доставки"></a>
+ <figcaption>Робоче місце: заробіток, справи й доставки на одному екрані. На всіх знімках вигадані дані, а назви магазину й постачальників замінено.</figcaption></figure>
+</div>
+<div class="facts">
+ <div><b>~3 місяці</b><span>від першого рядка коду до повної роботи</span></div>
+ <div><b>1 розробник</b><span>від аналізу до сервера й підтримки</span></div>
+ <div><b>90+ екранів</b><span>для власника й працівників</span></div>
+ <div><b>Щодня</b><span>у роботі з жовтня 2026 року</span></div>
+</div>
+
+<section>
+ <h2>Що заважало магазину</h2>
+ <div class="pair">
+  <div><h3>Було</h3><ul>
+   <li>Ціни постачальників змінюються щодня, а в 1С їх переносили вручну.</li>
+   <li>Тисячі товарів із дублями, без чіткої структури.</li>
+   <li>Накладні звіряли із замовленнями очима.</li>
+   <li>Касу й маржу рахували в Excel, окремо від замовлень.</li></ul></div>
+  <div><h3>Стало</h3><ul>
+   <li>Ціни й асортимент збираються в систему, націнка рахується за правилами.</li>
+   <li>Один каталог для всіх джерел, схожі товари зведено в пари.</li>
+   <li>Накладну розпізнає ШІ, людина лише підтверджує правки.</li>
+   <li>Маржу видно по кожному замовленню, клієнту й постачальнику.</li></ul></div>
+ </div>
+</section>
+
+<section>
+ <h2>Чотири задачі та їх рішення</h2>
+
+ <article class="story">
+  <div class="txt"><h3>Зібрати товари різних постачальників в один каталог</h3>
+  <div><p>Каталог працює як двопанельний файловий менеджер: зліва постачальник, справа власне дерево категорій. Нові товари система розкладає по папках сама, за схожістю назв.</p></div></div>
+  <figure><a href="img/commander.jpg"><img loading="lazy" src="img/commander.jpg" width="2400" height="1500" alt="Двопанельний каталог: товари постачальника зліва, власний каталог справа"></a><figcaption>В одній папці видно пропозиції всіх постачальників із цінами.</figcaption></figure>
+ </article>
+
+ <article class="story">
+  <div class="txt"><h3>Знайти, де той самий товар дешевший</h3>
+  <div><p>Штрихкоди є не завжди, тому пари підбираються за назвою, розміром упаковки, брендом і ціною. Кожна пара має оцінку збігу, а сумнівні перевіряє людина.</p></div></div>
+  <figure><a href="img/matches.jpg"><img loading="lazy" src="img/matches.jpg" width="2850" height="1785" alt="Таблиця однакових товарів у різних постачальників з оцінкою збігу"></a><figcaption>Дешевша пропозиція підсвічена зеленим.</figcaption></figure>
+ </article>
+
+ <article class="story">
+  <div class="txt"><h3>Прибрати ручну звірку накладних</h3>
+  <div><p>Накладні приходять у Telegram як фото, PDF, Excel або текст. ШІ читає документ, але сам нічого не змінює: останнє слово завжди за людиною.</p></div></div>
+  <ol class="flow">
+   <li><b>Накладна в Telegram</b>Працівник надсилає фото або файл</li>
+   <li><b>Розпізнавання</b>ШІ дістає товари, кількість і ціни</li>
+   <li><b>Пошук замовлення</b>Система знаходить відповідне й готує правки</li>
+   <li><b>Підтвердження</b>Людина приймає або відхиляє чернетку</li>
+  </ol>
+ </article>
+
+ <article class="story">
+  <div class="txt"><h3>Бачити заробіток, а не лише оборот</h3>
+  <div><p>Закупівля розкладена по постачальниках, поруч продаж і маржа. Поруч каса, гаманці, банк і звіт про прибуток.</p></div></div>
+  <figure><a href="img/margin.jpg"><img loading="lazy" src="img/margin.jpg" width="2850" height="1785" alt="Звіт про маржу за місяць по замовленнях і постачальниках"></a><figcaption>Маржа за місяць по днях, замовленнях і постачальниках.</figcaption></figure>
+ </article>
+</section>
+
+<section>
+ <div class="story phone" style="padding-top:0">
+  <div class="copy"><h2>Працює і з телефона</h2>
+  <p>Замовлення можна відкрити й перевірити дорогою на закупівлю чи доставку. Окремий застосунок не потрібен, вистачає браузера.</p>
+  <p>Усередині є інструкція для працівників із журналом змін.</p></div>
+  <figure><img loading="lazy" src="img/orders-m.jpg" width="585" height="1266" alt="Список замовлень на екрані телефона"></figure>
+ </div>
+</section>
+
+<section>
+ <h2>Що можна зробити для вашого бізнесу</h2>
+ <ul>
+  <li>Зв'язати 1С із сайтом, складом або власною системою.</li>
+  <li>Автоматизувати ціни, націнки й наповнення каталогу.</li>
+  <li>Налаштувати розпізнавання накладних і рахунків.</li>
+  <li>Перевести облік з Excel у зручну вебсистему.</li>
+  <li>Поступово відмовитися від 1С і не зупиняти роботу.</li>
+ </ul>
+</section>
+
+<section>
+ <h2>Технічно</h2>
+ <dl>
+  <dt>Система</dt><dd>C#, ASP.NET Core, Blazor, Entity Framework Core, SQLite</dd>
+  <dt>1С</dt><dd>читання через SQL Server, запис через OData, захищений тунель WireGuard між офісом і сервером</dd>
+  <dt>Інтеграції</dt><dd>Claude API, Telegram, сайт магазину, Google Drive, пошта</dd>
+  <dt>Надійність</dt><dd>резервні копії, оновлення й відкат однією командою</dd>
+  <dt>Підхід</dt><dd>код пишеться разом із ШІ-агентом Claude Code; архітектура, перевірка й відповідальність на розробникові</dd>
+ </dl>
+</section>
+</main>
+</div>
+<div class="contact" id="contact"><div class="wrap">
+ <h2>Розкажіть, що у вас досі робиться вручну</h2>
+ <p>Опишіть задачу кількома реченнями. У відповідь отримаєте варіант рішення і запитання, без яких його не оцінити.</p>
+ <p><a href="https://github.com/vadimvatsenko/portfolio/issues/new">Написати на GitHub</a> (запис буде видно всім, без особистих даних)</p>
+</div></div>
+</body>
+</html>
